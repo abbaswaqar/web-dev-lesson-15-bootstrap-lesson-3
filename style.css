@@ -10,13 +10,17 @@
     border: 2px solid black;
     background-color: lightgreen;
 }
-.container-sm{
+.container-1{
     border: 2px solid black;
     background-color: lightcoral;
+    color: white;
 }
-.container-md{
-    border: 5px solid black;
+.container-2{
+    border: 2px solid black;
     background-color: lightgoldenrodyellow;
-    padding: 3px;
-    margin-top: 10px;
+    color: white;
+}
+.container-3{
+    border: 2px solid black;
+    
 }
